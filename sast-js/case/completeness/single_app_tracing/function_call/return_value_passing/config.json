@@ -17,6 +17,10 @@
             {
               "compose": "!return_destruct_001_F.js && return_destruct_002_T.js",
               "scene": "解构返回"
+            },
+            {
+              "compose": "!return_two_levels_001_F.js && return_two_levels_001_T.js",
+              "scene": "两层返回值透传"
             }
           ]
         },
