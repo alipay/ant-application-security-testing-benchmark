@@ -53,6 +53,10 @@
             {
               "compose": "!argument_passing_this_binding_003_F.js && argument_passing_this_binding_004_T.js",
               "scene": "this绑定参数->apply"
+            },
+            {
+              "compose": "!argument_passing_local_var_001_F.js && argument_passing_local_var_002_T.js",
+              "scene": "局部变量中转的值传递"
             }
           ]
         }
